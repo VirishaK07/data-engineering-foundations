@@ -8,3 +8,6 @@ This project demonstrates basic data engineering tasks using Python:
 Tech used:
 - Python
 - CSV module
+
+
+Status: Day 1 setup completed
